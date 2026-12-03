@@ -1,7 +1,7 @@
 # Análisis Integral de Rentabilidad, Retención y Experimentación A/B — RappiPlus
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/acalixtroq/rappiplus-analytics/blob/main/rappiplus_end_to_end_analysis.ipynb)  
-🔗 **[Ver Dashboard Interactivo en Tableau Public]([https://public.tableau.com/views/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo])**
+🔗 **[Ver Dashboard Interactivo en Tableau Public](https://public.tableau.com/views/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo)**
 
 ## 🎯 Contexto y Objetivo del Proyecto
 **RappiPlus**, plataforma de comercio electrónico multipaís en Latinoamérica, buscaba evaluar la rentabilidad real de su operación, detectar puntos de fuga en su embudo de compra, medir la recurrencia de sus usuarios y validar estadísticamente el impacto de una nueva interfaz de *checkout*.
@@ -55,6 +55,6 @@ El proyecto abarca el ciclo completo de análisis de datos: auditoría y limpiez
 
 Haz clic en la imagen para explorar el dashboard interactivo completo en Tableau Public:
 
-[![RappiPlus - Análisis de Rentabilidad y Órdenes](https://public.tableau.com/static/images/Ra/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo/1.png)](https://tableau.com)
+[![RappiPlus - Análisis de Rentabilidad y Órdenes](https://public.tableau.com/static/images/Ra/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo/1.png)](https://public.tableau.com/views/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo)
 
-👉 **[Abrir Dashboard en Tableau Public]([https://tableau.com](https://public.tableau.com/views/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo))**
+👉 **[Abrir Dashboard en Tableau Public](https://public.tableau.com/views/RappiPlus-AnlisisdeRentabilidadyrdenes/OverviewEjecutivo)**
